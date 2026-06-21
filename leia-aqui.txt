@@ -1,0 +1,7 @@
+Orientações rápidas:
+- 📂 imagens/: coloque capas, exemplos de anúncios e artes para anúncios
+- 📂 videos-aulas/: vídeos curtos por módulo, conforme roteiros do conteúdo
+- 📂 audios-musicas/: trilhas sugeridas e narrações
+- 📂 slides-apresentacao/: arquivos de apresentação por módulo
+- 📂 planilhas-modelos/: controle de orçamento, ROI, propostas e contratos
+- 📂 mapas-mentais/: desenhos ou imagens dos fluxos de aprendizado
